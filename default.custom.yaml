@@ -3,22 +3,20 @@ patch:
     - schema: cangjie5_express
     - schema: cangjie_luminary_chords
     - schema: combo_pinyin
-    - schema: combo_pinyin_tonal_chords
+    - schema: combo_pinyin_legacy
+    - schema: combo_pinyin_steno
+    - schema: combo_pinyin_tone
+    - schema: combo_pinyin_tone_aux
+    - schema: combo_pinyin_split
     - schema: combo_jyutping
     - schema: detenele
     - schema: sancang
     - schema: sancang_simp
-
-  ascii_composer/switch_key/+:
-    Shift_L: set_ascii_mode
-    Shift_R: unset_ascii_mode
-
-  key_binder/bindings:
-    __patch:
-      - key_bindings:/emacs_editing
-      - key_bindings:/paging_with_minus_equal
-      #- key_bindings:/paging_with_comma_period
-      - key_bindings:/numbered_mode_switch
-      #- key_bindings:/optimized_mode_switch
-
-  menu/page_size: 3
+    - schema: sancang5
+    - schema: sancang5_simp
+    - schema: cangjie6
+    - schema: zhung
+    - schema: zhung_combo
+    - schema: zhung_pinyin
+    - schema: zhung_zhuyin
+    - schema: zhung_stenotype
