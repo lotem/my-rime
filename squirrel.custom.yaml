@@ -14,11 +14,11 @@ __patch:
     #- dual_themes
     #- dual_themes_starcraft
     #- vertical_text
-    #- big_foot
+    - big_foot
     #- large_text
     #- ultra_large_text
     #- large_pixel
-    - full_screen
+    #- full_screen
 
 dual_themes:
   patch/+:
