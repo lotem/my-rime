@@ -1,0 +1,30 @@
+[recipe]
+name = "囧氏自用 Rime 配置"
+catalogs = ["./catalog.toml"]
+dependencies = [
+  ":preset",
+  "combo-pinyin",
+  "combo-pinyin-steno",
+  "combo-jyutping",
+  "sancang",
+]
+
+[install]
+# 配置補丁
+source = ["*.custom.yaml"]
+# 自定義短語
+assets = ["custom_phrase.txt"]
+
+[[steps]]
+recipe = ":octagram"
+params = { schema = "combo_pinyin", variant = "hant" }
+
+[[steps]]
+recipe = "emoji:customize"
+params = { schema = "combo_pinyin" }
+
+[[steps]]
+patch = { config = "combo_pinyin", key = "menu/page_size", value = "3" }
+
+[[steps]]
+select = "combo_pinyin"

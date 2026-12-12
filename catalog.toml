@@ -1,0 +1,36 @@
+# Rime 配方名錄 (由 `rime catalog add` 創建)
+
+[recipes.combo-jyutping]
+name = "宮保粵拼"
+source = "lotem/rime-combo-jyutping"
+dependencies = ["jyutping"]
+provides = ["schema:combo_jyutping"]
+
+[recipes.combo-pinyin-steno]
+name = "宮保並擊術"
+source = "lotem/rime-combo-pinyin-steno"
+dependencies = [
+  "luna-pinyin",
+  "essay",
+  "combo-pinyin",
+]
+provides = [
+  "schema:combo_pinyin_steno",
+  "dict:combo_pinyin_steno",
+  "dict:combo_pinyin_steno.briefs",
+]
+
+[recipes.sancang]
+name = "三碼蒼頡"
+source = "lotem/rime-sancang"
+dependencies = [
+  "luna-pinyin",
+  "pinyin-simp",
+  "essay",
+]
+provides = [
+  "schema:sancang",
+  "schema:sancang_simp",
+  "dict:sancang",
+  "dict:sancang_simp",
+]
